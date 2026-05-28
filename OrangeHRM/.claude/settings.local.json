@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s \"https://api.github.com/repos/Himu143/WebAutomation-OrangeHRM-With-Selenium-TestNG/contents/src/test/java/pages\")",
+      "Bash(if not:*)",
+      "Bash(wc -l /c/Users/2478734/Downloads/OrangeHRM/OrangeHRM/screenshots/*.png)"
+    ]
+  }
+}

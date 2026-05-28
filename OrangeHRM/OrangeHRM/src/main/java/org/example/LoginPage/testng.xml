@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:\Users\2478734\Downloads\OrangeHRM\OrangeHRM\src\main\java\org\example\LoginPage\TestCases.java">
+        <parameter name="Browser" value="chrome"/>
+        <parameter name="Url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+        <classes>
+            <class name="org.example.LoginPage.TestCases">
+                <methods>
+                    <include name="setCredentials"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
